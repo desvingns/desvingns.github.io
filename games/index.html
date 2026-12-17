@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Root Cause Games — Crystal Bastion TD &amp; Chop Chop Chef</title>
-  <meta name="description" content="Watch Crystal Bastion TD and Chop Chop Chef in action. Play on iOS and Android.">
+  <title>Root Cause Games — Chop Chop Chef &amp; Crystal Bastion TD</title>
+  <meta name="description" content="Watch Chop Chop Chef and Crystal Bastion TD in action. Play on iOS and Android.">
   <link rel="canonical" href="https://desvingns.github.io/games/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Root Cause Games">
-  <meta property="og:description" content="Defend a crystal fortress or run a kitchen with a friend. Watch gameplay and get the games for iOS and Android.">
+  <meta property="og:description" content="Run a kitchen with a friend or defend a crystal fortress. Watch gameplay and get the games for iOS and Android.">
   <meta property="og:url" content="https://desvingns.github.io/games/">
   <meta property="og:image" content="https://desvingns.github.io/games/img/studio-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Crystal Bastion TD and Chop Chop Chef by Root Cause Games">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#080f1b">
+  <meta name="theme-color" content="#1e0d1f">
   <link rel="icon" href="img/studio.webp" type="image/webp">
   <link rel="stylesheet" href="showcase.css">
   <script src="showcase.js" defer></script>
@@ -73,7 +73,7 @@
   </svg>
 
   <header>
-    <a class="brand" href="#crystal-bastion" aria-label="Root Cause Games home">
+    <a class="brand" href="#chop-chop-chef" aria-label="Root Cause Games home">
       <img src="img/studio.webp" width="52" height="52" alt="">
       <span>Root Cause<small>Games</small></span>
     </a>
@@ -83,11 +83,11 @@
       </button>
       <div id="library" hidden>
         <h2>Our games</h2>
-        <a href="#crystal-bastion">
-          <img src="img/cb-icon.webp" width="44" height="44" alt="">Crystal Bastion TD
-        </a>
         <a href="#chop-chop-chef">
           <img src="img/ccc-icon.webp" width="44" height="44" alt="">Chop Chop Chef
+        </a>
+        <a href="#crystal-bastion">
+          <img src="img/cb-icon.webp" width="44" height="44" alt="">Crystal Bastion TD
         </a>
         <button class="studio-link" aria-haspopup="dialog" aria-controls="studio">Studio</button>
       </div>
@@ -105,10 +105,66 @@
   </header>
   <main>
     <h1 class="sr">Root Cause Games</h1>
+    <article id="chop-chop-chef" class="world kitchen" aria-label="Chop Chop Chef" data-music="media/kitchen.mp3">
+      <picture class="scene" aria-hidden="true">
+        <source media="(max-width: 850px)" srcset="img/kitchen-small.webp">
+        <img src="img/kitchen.webp" alt="" fetchpriority="high">
+      </picture>
+      <div class="shade"></div>
+      <div class="details">
+        <h2 tabindex="-1">
+          <span class="sr">Chop Chop Chef</span>
+          <img src="img/chef-logo.webp" width="800" height="522" class="chef-title" alt="">
+        </h2>
+        <p class="genre">
+          <span><svg class="icon" aria-hidden="true"><use href="#pan"/></svg>Cooking</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#team"/></svg>Solo & co-op</span>
+        </p>
+        <div class="stores">
+          <a href="https://apps.apple.com/app/id6824197527" aria-label="Chop Chop Chef on the App Store">
+            <svg class="store-icon" aria-hidden="true"><use href="#apple"/></svg>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.skywardatelier.chopchopchef" aria-label="Chop Chop Chef on Google Play">
+            <svg class="store-icon" aria-hidden="true"><use href="#google"/></svg>
+            <span><small>Get it on</small>Google Play</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="shelf">
+        <section class="reel" aria-label="Chop Chop Chef gameplay">
+          <div class="reel-heading">
+            <h3>Gameplay</h3>
+            <button class="motion circle" aria-label="Pause animations"><svg class="icon" aria-hidden="true"><use href="#pause"/></svg></button>
+          </div>
+          <div class="clips">
+            <a class="clip" href="media/chop.mp4" aria-label="Watch gameplay — Chop fresh vegetables on the rooftop">
+              <img src="img/chop.webp" width="544" height="306" alt="Chop fresh vegetables on the rooftop">
+              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+            <a class="clip" href="media/toss.mp4" aria-label="Watch gameplay — Toss ingredients across the kitchen to your teammate">
+              <img src="img/toss.webp" width="544" height="306" alt="Toss ingredients across the kitchen to your teammate">
+              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+            <a class="clip" href="media/serve.mp4" aria-label="Watch gameplay — Serve a burger before the order expires">
+              <img src="img/serve.webp" width="544" height="306" alt="Serve a burger before the order expires">
+              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+          </div>
+        </section>
+        <a href="#crystal-bastion" class="next" aria-label="Next game — Crystal Bastion TD">
+          <span class="teaser"><img src="img/bastion-small.webp" alt=""></span>
+          <span class="next-label"><small>Next game</small>Crystal Bastion TD</span>
+          <span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </article>
+
     <article id="crystal-bastion" class="world bastion" aria-label="Crystal Bastion TD" data-music="media/bastion.mp3">
       <picture class="scene" aria-hidden="true">
         <source media="(max-width: 850px)" srcset="img/bastion-small.webp">
-        <img src="img/bastion.webp" alt="" fetchpriority="high">
+        <img src="img/bastion.webp" alt="" fetchpriority="low">
       </picture>
       <div class="shade"></div>
       <div class="details">
@@ -207,62 +263,6 @@
         </a>
       </div>
     </article>
-
-    <article id="chop-chop-chef" class="world kitchen" aria-label="Chop Chop Chef" data-music="media/kitchen.mp3">
-      <picture class="scene" aria-hidden="true">
-        <source media="(max-width: 850px)" srcset="img/kitchen-small.webp">
-        <img src="img/kitchen.webp" alt="" fetchpriority="low">
-      </picture>
-      <div class="shade"></div>
-      <div class="details">
-        <h2 tabindex="-1">
-          <span class="sr">Chop Chop Chef</span>
-          <img src="img/chef-logo.webp" width="800" height="522" class="chef-title" alt="">
-        </h2>
-        <p class="genre">
-          <span><svg class="icon" aria-hidden="true"><use href="#pan"/></svg>Cooking</span>
-          <span><svg class="icon" aria-hidden="true"><use href="#team"/></svg>Solo & co-op</span>
-        </p>
-        <div class="stores">
-          <a href="https://apps.apple.com/app/id6824197527" aria-label="Chop Chop Chef on the App Store">
-            <svg class="store-icon" aria-hidden="true"><use href="#apple"/></svg>
-            <span><small>Download on the</small>App Store</span>
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.skywardatelier.chopchopchef" aria-label="Chop Chop Chef on Google Play">
-            <svg class="store-icon" aria-hidden="true"><use href="#google"/></svg>
-            <span><small>Get it on</small>Google Play</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="shelf">
-        <section class="reel" aria-label="Chop Chop Chef gameplay">
-          <div class="reel-heading">
-            <h3>Gameplay</h3>
-            <button class="motion circle" aria-label="Pause animations"><svg class="icon" aria-hidden="true"><use href="#pause"/></svg></button>
-          </div>
-          <div class="clips">
-            <a class="clip" href="media/chop.mp4" aria-label="Watch gameplay — Chop fresh vegetables on the rooftop">
-              <img src="img/chop.webp" width="544" height="306" alt="Chop fresh vegetables on the rooftop">
-              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
-            </a>
-            <a class="clip" href="media/toss.mp4" aria-label="Watch gameplay — Toss ingredients across the kitchen to your teammate">
-              <img src="img/toss.webp" width="544" height="306" alt="Toss ingredients across the kitchen to your teammate">
-              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
-            </a>
-            <a class="clip" href="media/serve.mp4" aria-label="Watch gameplay — Serve a burger before the order expires">
-              <img src="img/serve.webp" width="544" height="306" alt="Serve a burger before the order expires">
-              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
-            </a>
-          </div>
-        </section>
-        <a href="#crystal-bastion" class="next" aria-label="Next game — Crystal Bastion TD">
-          <span class="teaser"><img src="img/bastion-small.webp" alt=""></span>
-          <span class="next-label"><small>Next game</small>Crystal Bastion TD</span>
-          <span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
-        </a>
-      </div>
-    </article>
     <div class="sparks" aria-hidden="true"></div>
   </main>
 
@@ -292,8 +292,8 @@
     <footer>
       <small>© 2026 Root Cause Games</small>
       <div>Game privacy policies</div>
-      <a href="../crystal-bastion-td/privacy-policy/">Crystal Bastion TD</a>
       <a href="../chop-chop-chef/privacy-policy/">Chop Chop Chef</a>
+      <a href="../crystal-bastion-td/privacy-policy/">Crystal Bastion TD</a>
     </footer>
   </dialog>
 </body>
