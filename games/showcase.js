@@ -39,7 +39,8 @@
     icon(music, enabled ? "sound" : "muted");
     music.setAttribute("aria-pressed", String(enabled));
     music.title = enabled ? "Turn music off" : "Turn music on";
-    if (!enabled || document.hidden) {
+    music.hidden = !active.dataset.music;
+    if (music.hidden || !enabled || document.hidden) {
       audio.pause();
       return;
     }
@@ -100,15 +101,17 @@
       else link.removeAttribute("aria-current");
     }
     clips = [...active.querySelectorAll(".clip")];
-    document.title = active.getAttribute("aria-label") + " — Root Cause Games";
+    const beta = active.querySelector(".beta");
+    document.title = active.getAttribute("aria-label") + (beta ? " · " + beta.textContent : "") + " — Root Cause Games";
     setMotion(motion);
     setMusic(soundtrack);
     if (moveFocus) active.querySelector("h2").focus({preventScroll: true});
     window.scrollTo(0, 0);
   }
 
-  function switchGame() {
-    location.hash = active.querySelector(".next").hash;
+  function switchGame(direction) {
+    const target = (worlds.indexOf(active) + direction + worlds.length) % worlds.length;
+    location.hash = worlds[target].id;
   }
   window.addEventListener("hashchange", () => selectGame(true));
   library.querySelectorAll("a").forEach(link => {
@@ -193,7 +196,7 @@
         !library.hidden || studio.open || event.target === video) return;
     if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
       if (viewer.open) showClip(index + (event.key === "ArrowLeft" ? -1 : 1));
-      else switchGame();
+      else switchGame(event.key === "ArrowLeft" ? -1 : 1);
     }
   });
   let start;
@@ -208,7 +211,7 @@
     start = null;
     if (Math.abs(dx) < 65 || Math.abs(dx) < Math.abs(dy) * 1.7) return;
     if (viewer.open) showClip(index + (dx > 0 ? -1 : 1));
-    else switchGame();
+    else switchGame(dx > 0 ? -1 : 1);
   }, {passive: true});
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) video.pause();

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Root Cause Games — Chop Chop Chef &amp; Crystal Bastion TD</title>
-  <meta name="description" content="Watch Chop Chop Chef and Crystal Bastion TD in action. Play on iOS and Android.">
+  <title>Root Cause Games — Chop Chop Chef, Crystal Bastion TD &amp; SunScrap</title>
+  <meta name="description" content="Play Chop Chop Chef and Crystal Bastion TD on iOS and Android. Watch gameplay from the SunScrap closed beta.">
   <link rel="canonical" href="https://desvingns.github.io/games/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Root Cause Games">
-  <meta property="og:description" content="Run a kitchen with a friend or defend a crystal fortress. Watch gameplay and get the games for iOS and Android.">
+  <meta property="og:description" content="Run a kitchen, defend a crystal fortress or explore a mountain of scrap. Get our released games and preview SunScrap, now in closed beta.">
   <meta property="og:url" content="https://desvingns.github.io/games/">
   <meta property="og:image" content="https://desvingns.github.io/games/img/studio-share.jpg">
   <meta property="og:image:width" content="1200">
@@ -17,8 +17,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1e0d1f">
   <link rel="icon" href="img/studio.webp" type="image/webp">
-  <link rel="stylesheet" href="showcase.css">
-  <script src="showcase.js" defer></script>
+  <link rel="stylesheet" href="showcase.css?v=3">
+  <script src="showcase.js?v=3" defer></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -88,6 +88,9 @@
         </a>
         <a href="#crystal-bastion">
           <img src="img/cb-icon.webp" width="44" height="44" alt="">Crystal Bastion TD
+        </a>
+        <a href="#sunscrap">
+          <img src="img/sunscrap-icon.webp" width="44" height="44" alt="">SunScrap <small>Closed beta</small>
         </a>
         <button class="studio-link" aria-haspopup="dialog" aria-controls="studio">Studio</button>
       </div>
@@ -256,6 +259,48 @@
             </a>
           </div>
         </section>
+        <a href="#sunscrap" class="next" aria-label="Next game — SunScrap, closed beta">
+          <span class="teaser"><img src="img/sunscrap-small.webp" alt=""></span>
+          <span class="next-label"><small>Next game</small>SunScrap</span>
+          <span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </article>
+
+    <article id="sunscrap" class="world salvage" aria-label="SunScrap">
+      <picture class="scene" aria-hidden="true">
+        <source media="(max-width: 850px)" srcset="img/sunscrap-small.webp">
+        <img src="img/sunscrap.webp" alt="" fetchpriority="low">
+      </picture>
+      <div class="shade"></div>
+      <div class="details">
+        <h2 tabindex="-1">
+          <img src="img/sunscrap-logo.webp" width="1120" height="704" alt="SunScrap">
+        </h2>
+        <p class="beta">Closed beta</p>
+        <p class="pitch">Climb a mountain of scrap. Turn what you find into upgrades for your little robot.</p>
+      </div>
+      <div class="shelf">
+        <section class="reel" aria-label="SunScrap gameplay">
+          <div class="reel-heading">
+            <h3>Gameplay</h3>
+            <button class="motion circle" aria-label="Pause animations"><svg class="icon" aria-hidden="true"><use href="#pause"/></svg></button>
+          </div>
+          <div class="clips">
+            <a class="clip" href="media/climb.mp4" aria-label="Watch gameplay — Climb the scrap heap">
+              <img src="img/climb.webp" width="544" height="306" alt="The little robot climbs a steep pile of scrap">
+              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+            <a class="clip" href="media/backpack.mp4" aria-label="Watch gameplay — Build a backpack">
+              <img src="img/backpack.webp" width="544" height="306" alt="A new backpack takes shape on the robot in the workshop">
+              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+            <a class="clip" href="media/sandstorm.mp4" aria-label="Watch gameplay — Run for shelter in a sandstorm">
+              <img src="img/sandstorm.webp" width="544" height="306" alt="The robot races home as a sandstorm sweeps over the valley">
+              <span class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+          </div>
+        </section>
         <a href="#chop-chop-chef" class="next" aria-label="Next game — Chop Chop Chef">
           <span class="teaser"><img src="img/kitchen-small.webp" alt=""></span>
           <span class="next-label"><small>Next game</small>Chop Chop Chef</span>
@@ -294,6 +339,7 @@
       <div>Game privacy policies</div>
       <a href="../chop-chop-chef/privacy-policy/">Chop Chop Chef</a>
       <a href="../crystal-bastion-td/privacy-policy/">Crystal Bastion TD</a>
+      <a href="../sunscrap/privacy-policy/">SunScrap</a>
     </footer>
   </dialog>
 </body>
